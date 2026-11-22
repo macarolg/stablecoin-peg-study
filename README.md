@@ -20,6 +20,16 @@ verifiability. This repository holds **code, execution logs and SHA-256 manifest
 | Folder | Hypothesis | What it is |
 |---|---|---|
 | `h8_redemption/` | H8 (does the US banking close lock the USDC redemption channel?) | Blind data collection for the pre-registered test T2′ |
+| `binance_2wqvf/` | H5 (cross-exchange price dispersion), Binance case as an imperfect placebo | Rules fixed before opening the blind data (attachment to the dated update of OSF registration `2wqvf`) |
+
+### `binance_2wqvf/`
+
+- **Pre-registration:** OSF registration `2wqvf` (12 Nov 2026) and its dated update. The OSF holds the
+  update text only; the full rules are in the attachment below.
+- `02_BATERIA_PREVIA_BINANCE_v7.md` (in Portuguese): reading rule, test battery and execution rules,
+  written **before** the quarantined Binance data were opened. Everything is labelled "post-blind".
+  SHA-256: `70fe1e77be554a5dd8b668a7ab3527fb48aa96bffba3b66492aec6b564368383`.
+- No data and no results are here.
 
 ### `h8_redemption/`
 
