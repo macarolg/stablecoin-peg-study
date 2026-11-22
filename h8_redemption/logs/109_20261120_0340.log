@@ -1,0 +1,17 @@
+SCRIPT 109 — lista CCTP (Ethereum) pela documentação oficial da Circle
+execução: 2026-11-20T03:40:25-03:00 (acesso UTC 2026-11-20T06:40:25Z)
+página V1: https://developers.circle.com/cctp/v1/evm-smart-contracts — HTTP 200, 286861 bytes, SHA-256 c35117fbd414983f23401601d5016815bc1ab0a8bff1afb803e9d94da8706995; cópia em dados/publicos/cctp_circle_docs/cctp_v1_evm_smart_contracts_20261120_064025.html; 4 contratos na linha Ethereum
+  V1 TokenMessenger: 0xBd3fa81B58Ba92a82136038B25aDec7066af3155
+  V1 MessageTransmitter: 0x0a992d191DEeC32aFe36203Ad87D7d289a738F81
+  V1 TokenMinter: 0xc4922d64a24675E16e1586e3e3Aa56C06fABe907
+  V1 Message: 0xB2f38107A18f8599331677C14374Fd3A952fb2c8
+página V2: https://developers.circle.com/cctp/references/contract-addresses — HTTP 200, 381357 bytes, SHA-256 472296cf400e5d645eb917f58bd2373f3231d0022babbc7c75d347171cf5abe5; cópia em dados/publicos/cctp_circle_docs/cctp_references_contract_addresses_20261120_064025.html; 5 contratos na linha Ethereum
+  V2 TokenMessengerV2: 0x28b5a0e9C621a5BadaA536219b3a228C8168cf5d
+  V2 TokenMessengerWithFees: 0x71f54F818671cD0D7ea140Da213e5C8b5C92a408
+  V2 MessageTransmitterV2: 0x81D40F21F12A8F0E3252Bccb954D722d4c464B64
+  V2 TokenMinterV2: 0xfd78EE919681417d192449715b2594ab58f5D002
+  V2 MessageV2: 0xec546b6B005471ECf012e5aF77FBeC07e0FD8f78
+gerado: documentos/2026-11-19_PLANO_COLETA_DEX_QUARENTENA/LISTA_CCTP_ETHEREUM_CIRCLE_20261120.csv — 9 contratos (9 endereços distintos)
+SHA-256 da lista: 5ed30a3d08b59bfc638852066acc8b280ab68654730d0d701d45690ae24fde05
+nenhum evento do USDC foi baixado por este script.
+fim sem erros.

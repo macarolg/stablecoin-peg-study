@@ -1,0 +1,9 @@
+[03:58:10] SCRIPT 110 — etapa oferta; quarentena dados/publicos/_QUARENTENA_RESGATE; cegueira: nenhum valor é decodificado
+[03:58:10] oferta 2026: 359 retratos a buscar (0 já gravados no total)
+[03:59:13] oferta 2026: 100 retratos nesta rodada (último: 17ET 2026-03-02, bloco 24572606)
+[04:00:17] oferta 2026: 200 retratos nesta rodada (último: 17ET 2026-04-29, bloco 24988294)
+[04:01:23] oferta 2026: 300 retratos nesta rodada (último: fimdiaUTC 2026-06-27, bloco 25412424)
+[04:02:01] oferta 2026: concluído — 359 retratos nesta rodada
+[04:02:01] RESUMO oferta 17ET: esperados 1172; gravados 474; faltam 698 (primeiro 2022-02-07, último 2025-12-31); duplicados 0
+[04:02:01] RESUMO oferta fimdiaUTC: esperados 1705; gravados 680; faltam 1025 (primeiro 2022-02-04, último 2025-12-31); duplicados 0
+[04:02:01] fim; log em scripts/logs/110_oferta_2026_20261120_0358.log

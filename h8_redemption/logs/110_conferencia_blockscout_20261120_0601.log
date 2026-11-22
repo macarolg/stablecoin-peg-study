@@ -1,0 +1,4 @@
+[06:01:53] SCRIPT 110 — etapa conferencia_blockscout; quarentena dados/publicos/_QUARENTENA_RESGATE; cegueira: nenhum valor é decodificado
+[06:03:36] Blockscout: limite de chamadas na janela 22332088-22332112; grava o que já foi comparado
+[06:03:36] Blockscout: nenhuma janela comparada nesta rodada (limite de chamadas)
+[06:03:36] fim; log em scripts/logs/110_conferencia_blockscout_20261120_0601.log

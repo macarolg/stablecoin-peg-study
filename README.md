@@ -1,0 +1,45 @@
+# stablecoin-peg-study
+
+Replication package for a master's thesis (FGV EESP, 2026) on USD stablecoins, oracles and
+verifiability. This repository holds **code, execution logs and SHA-256 manifests only**.
+
+> Pacote de replicação de uma dissertação de mestrado (FGV EESP, 2026) sobre stablecoins em
+> dólar, oráculos e verificabilidade. Contém **apenas código, logs de execução e manifestos
+> SHA-256**. Os scripts e as fichas estão comentados em português.
+
+## What is NOT here
+
+- **No raw data.** Market and on-chain data are re-downloadable from the public sources named in
+  each script header.
+- **No licensed data (e.g., Bloomberg).** Analyses that use licensed data list the series used;
+  anyone with access to the provider can rebuild them.
+- No API keys or credentials.
+
+## Contents
+
+| Folder | Hypothesis | What it is |
+|---|---|---|
+| `h8_redemption/` | H8 (does the US banking close lock the USDC redemption channel?) | Blind data collection for the pre-registered test T2′ |
+
+### `h8_redemption/`
+
+- **Pre-registration:** OSF registration `9vaq4` (Secondary Data Preregistration, 20 Nov 2026).
+- `scripts/`: 109 (Circle CCTP contract list), 110 (blind USDC mint/burn collector) and its test
+  with invented data, 111 (reader for the locked analysis), 112 (SHA-256 manifest), 113 (controls:
+  Kraken, VIX from FRED, bitcoin from Bitfinex).
+- `logs/`: execution logs (counts and hashes only; the data were not opened). Files ending in
+  `LARGADA_DUPLICADA_DESCARTADA` record a duplicated start that was discarded.
+- `manifest/`: `MANIFESTO_SHA256_QUARENTENA_RESGATE_20261120_2315.csv` lists the 19,725 collected
+  files (558,653,713 bytes). SHA-256 of the manifest:
+  `4813001188c9655d229671dd391ff91f1161770969c0dbf62113cfc22bb1c410`.
+  `LISTA_CCTP_ETHEREUM_CIRCLE_20261120.csv` is the contract list fixed before the first download.
+- `docs/`: script sheet (ficha) of script 110.
+
+To check the manifest: `sha256sum MANIFESTO_SHA256_QUARENTENA_RESGATE_20261120_2315.csv`
+(Linux/macOS) or `Get-FileHash -Algorithm SHA256 <file>` (Windows PowerShell).
+
+The analysis script (108) will be added after the analysis is run, as stated in the registration.
+
+## Environment
+
+Python 3.13 (Windows 11). Package versions are in each script header.

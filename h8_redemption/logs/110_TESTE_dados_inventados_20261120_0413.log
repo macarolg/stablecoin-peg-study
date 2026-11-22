@@ -1,0 +1,55 @@
+110_TESTE_dados_inventados_coleta_cega_ponta_a_ponta — execução 2026-11-20 04:13
+Nenhum dado real lido; nenhuma rede acessada (RPC e HTTP simulados).
+
+cadeia inventada: 1995 eventos; bloco finalizado 20576471
+[PASSOU] busca «último bloco antes de T» acerta 3 alvos (inverno, troca de horário, verão)
+[PASSOU] bloco com carimbo IGUAL ao alvo não conta como «antes»
+[PASSOU] queda simulada interrompe a coleta com parada controlada (estado salvo)
+[PASSOU] retomada: queimas completas, sem lacuna  (coletado=501; verdade=501)
+[PASSOU] retomada: emissões completas (inclui a rajada de 1.200), sem lacuna  (coletado=1494; verdade=1494)
+[PASSOU] arquivo órfão da queda foi para _orfaos/ (não entra na leitura)
+[PASSOU] excesso de registros (limite 500) fez o coletor dividir o intervalo
+[PASSOU] período: primeiro bloco ≥ 01/01 00:00 UTC e último < 01/08 00:00 UTC (fronteiras exatas)
+[PASSOU] arquivo gravado = bytes crus da resposta (gzip) e SHA-256 do índice confere
+[PASSOU] retratos: um por alvo (17ET e fim de dia UTC), sem duplicata  (364 retratos; 364 alvos)
+[PASSOU] retratos: bloco = último antes do alvo, em todos
+[PASSOU] retratos: totalSupply cru = oferta verdadeira depois do bloco (inteiro exato)
+[PASSOU] oferta é retomável: rodar de novo não duplica nada
+[PASSOU] conferência: todas as janelas idênticas entre as duas fontes; carimbos e retratos iguais  ({'janelas': 80, 'iguais': 80, 'ts_ok': 50, 'ts_n': 50, 'r_ok': 20, 'r_n': 20, 'n_prim': 1227, 'n_res': 1227})
+[PASSOU] conferência não ficou vazia (metade das janelas centrada em blocos com registro)  (registros conferidos=1227)
+[PASSOU] conferência detecta diferença: se a 2ª fonte omite registros, as janelas afetadas saem «não idênticas»  ({'janelas': 80, 'iguais': 65, 'ts_ok': 5, 'ts_n': 5, 'r_ok': 2, 'r_n': 2, 'n_prim': 1227, 'n_res': 613})
+[PASSOU] Blockscout (3ª fonte): mesmas janelas, todas idênticas registro a registro (inclui a rajada > 1.000)  ({'jan': 80, 'iguais': 80, 'n_prim': 1227, 'n_bs': 1227})
+[PASSOU] Blockscout: registro faltando na 3ª fonte é detectado  ({'jan': 80, 'iguais': 65, 'n_prim': 1227, 'n_bs': 613})
+[PASSOU] Kraken: negócios de todas as páginas viram 1 vela por minuto com negócio (sem duplicar a sobra entre meses)  (velas=70272; esperado=70272)
+[PASSOU] Kraken: fechamento da vela = preço do negócio; formato do script 29 (time em ms UTC)
+[PASSOU] bitcoin: uma vela por minuto inventado, sem perda entre páginas de 10.000  (n=70272)
+[PASSOU] VIX: dias com «.» saem; o resto entra como número
+SCRIPT 112 — manifesto SHA-256 da quarentena da Frente 2 (H8)
+execução: 2026-11-20T04:13:44-03:00
+cegueira: arquivos lidos só como bytes; nenhum conteúdo exibido.
+lido: dados/publicos/_QUARENTENA_RESGATE — 139 arquivos, 1667042 bytes; por subpasta: {'_orfaos': 1, 'blocos': 2, 'btc_bitfinex': 10, 'conferencia': 2, 'eventos': 46, 'kraken': 75, 'oferta': 2, 'vix': 1}
+gerado: documentos/2026-11-19_PLANO_COLETA_DEX_QUARENTENA/MANIFESTO_SHA256_QUARENTENA_RESGATE_20261120_0413.csv — 139 linhas
+SHA-256 do próprio manifesto: 32cbd63af1f6a8745e0b9daa6a8570347d50e8726e439b197869cdc66bf174ff
+fim sem erros.
+[PASSOU] manifesto: uma linha por arquivo da quarentena, hashes conferem  (139 linhas; 139 arquivos)
+SCRIPT 112 — manifesto SHA-256 da quarentena da Frente 2 (H8)
+execução: 2026-11-20T04:13:45-03:00
+cegueira: arquivos lidos só como bytes; nenhum conteúdo exibido.
+PARADA: MANIFESTO_SHA256_QUARENTENA_RESGATE_20261120_0413.csv já existe; nada foi gravado (nunca sobrescrever).
+[PASSOU] manifesto nunca sobrescreve (2ª chamada no mesmo minuto para)
+[PASSOU] leitura: colunas exatamente as que o 108 usa (ts, valor, bruto, tipo, contraparte)  (['ts', 'valor', 'bruto', 'tipo', 'contraparte'])
+[PASSOU] leitura: todos os eventos, valores inteiros idênticos aos inventados
+[PASSOU] leitura: carimbo = blockTimestamp do registro (UTC, ns)
+[PASSOU] lista CCTP: 9 endereços em minúsculas; o TokenMinter V1 está nela
+[PASSOU] sanidade (item f) com a leitura: 100% dos dias batem em inteiros  (fração=1.0)
+[PASSOU] B do 108 com a leitura = B verdadeiro (sem a ponte CCTP), todos os dias  (maior diferença=0.00e+00)
+[PASSOU] sem a lista CCTP o B ficaria maior (a exclusão funciona)
+[PASSOU] ponta a ponta: efeito verdadeiro Δβ > 0 → T2′ «compatível»  (n=146; reaberturas=32; IC90 Δβ=(0.0089, 0.0112))
+[PASSOU] ponta a ponta: itens (d) e (e) avaliados com VIX, bitcoin e Kraken lidos da quarentena  (itens={'a': 'ok', 'b': 'ok', 'c': 'ok', 'd': 'ok', 'e': 'ok'}; final=compativel)
+[PASSOU] trava: a leitura recusa a quarentena REAL sem permissão explícita
+[PASSOU] log do coletor não contém nenhum valor de queima, emissão ou oferta
+[PASSOU] código do coletor nunca converte o campo data nem o totalSupply em número
+[PASSOU] texto registrado (arquivo 12) intacto: SHA-256 = o travado no 108
+[PASSOU] 108 continua travado (main para antes de ler dados)
+
+RESUMO: 38/38 testes passaram.

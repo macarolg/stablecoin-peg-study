@@ -1,0 +1,6 @@
+[04:20:58] SCRIPT 110 — etapa situacao; quarentena dados/publicos/_QUARENTENA_RESGATE; cegueira: nenhum valor é decodificado
+[04:20:58] RESUMO emissao: 206 arquivos; 1727169 registros; último bloco coberto 25656292; lacunas nenhuma; sobreposições nenhuma; sem carimbo 0; estrutura/removidos 0; completo=True; SHA-256 do índice 1f2d8c15ac263d9e0ee9e1c83abdc0a619662c3631cf5db1082e2869050f3e10
+[04:20:58] RESUMO queima: 114 arquivos; 1038578 registros; último bloco coberto 25656292; lacunas nenhuma; sobreposições nenhuma; sem carimbo 0; estrutura/removidos 0; completo=True; SHA-256 do índice eb783fd7e4e0636060155f7af8a829c59329d0ff3a736d71c034f4fc7d2cfe48
+[04:20:58] RESUMO oferta 17ET: esperados 1172; gravados 1172; faltam 0; duplicados 0
+[04:20:58] RESUMO oferta fimdiaUTC: esperados 1705; gravados 1705; faltam 0; duplicados 0
+[04:20:58] fim; log em scripts/logs/110_situacao_20261120_0420.log

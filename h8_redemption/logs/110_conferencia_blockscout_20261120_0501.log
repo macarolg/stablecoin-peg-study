@@ -1,0 +1,3 @@
+[05:01:36] SCRIPT 110 — etapa conferencia_blockscout; quarentena dados/publicos/_QUARENTENA_RESGATE; cegueira: nenhum valor é decodificado
+[05:02:14] CONFERÊNCIA (Blockscout, sementes 20261120/20261121, fatia 0–4): 1 de 10 janela×tipo idênticas; registros primário 126 × Blockscout 0; arquivo conferencia/conferencia_blockscout_20261120_0502.csv (SHA-256 b7cf68ffb633e46d650fd81009c4d0d067344062bb735f758cf93aa56bd7c6da)
+[05:02:14] fim; log em scripts/logs/110_conferencia_blockscout_20261120_0501.log

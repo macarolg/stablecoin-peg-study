@@ -1,0 +1,19 @@
+[03:55:15] SCRIPT 110 — etapa eventos; quarentena dados/publicos/_QUARENTENA_RESGATE; cegueira: nenhum valor é decodificado
+[03:55:19] período: blocos 13717847 a 25656292 (carimbos 1638316845 a 1785542399; bloco anterior 1638316790, seguinte 1785542411)
+[03:57:38] queima: 25 arquivos nesta rodada, 114445 registros; próximo bloco 18217847 (37.7% do período)
+[03:59:03] queima: 50 arquivos nesta rodada, 318961 registros; próximo bloco 21617847 (66.2% do período)
+[04:01:42] queima: 75 arquivos nesta rodada, 604062 registros; próximo bloco 23767847 (84.2% do período)
+[04:04:31] queima: 100 arquivos nesta rodada, 871349 registros; próximo bloco 24967847 (94.2% do período)
+[04:05:26] queima: concluído nesta rodada — 114 arquivos, 1038578 registros
+[04:05:41] emissao: 25 arquivos nesta rodada, 46732 registros; próximo bloco 18217847 (37.7% do período)
+[04:06:07] emissao: 50 arquivos nesta rodada, 274703 registros; próximo bloco 21917847 (68.7% do período)
+[04:06:31] emissao: 75 arquivos nesta rodada, 535066 registros; próximo bloco 23017847 (77.9% do período)
+[04:06:53] emissao: 100 arquivos nesta rodada, 782198 registros; próximo bloco 23505347 (82.0% do período)
+[04:07:17] emissao: 125 arquivos nesta rodada, 1013508 registros; próximo bloco 23880347 (85.1% do período)
+[04:07:43] emissao: 150 arquivos nesta rodada, 1249471 registros; próximo bloco 24280347 (88.5% do período)
+[04:08:11] emissao: 175 arquivos nesta rodada, 1483075 registros; próximo bloco 24905347 (93.7% do período)
+[04:08:38] emissao: 200 arquivos nesta rodada, 1680302 registros; próximo bloco 25530347 (98.9% do período)
+[04:08:46] emissao: concluído nesta rodada — 206 arquivos, 1727169 registros
+[04:08:46] RESUMO emissao: 206 arquivos; 1727169 registros; último bloco coberto 25656292; lacunas nenhuma; sobreposições nenhuma; sem carimbo 0; estrutura/removidos 0; completo=True; SHA-256 do índice 1f2d8c15ac263d9e0ee9e1c83abdc0a619662c3631cf5db1082e2869050f3e10
+[04:08:46] RESUMO queima: 114 arquivos; 1038578 registros; último bloco coberto 25656292; lacunas nenhuma; sobreposições nenhuma; sem carimbo 0; estrutura/removidos 0; completo=True; SHA-256 do índice eb783fd7e4e0636060155f7af8a829c59329d0ff3a736d71c034f4fc7d2cfe48
+[04:08:46] fim; log em scripts/logs/110_eventos_20261120_0355.log
