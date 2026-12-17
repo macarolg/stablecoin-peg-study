@@ -21,6 +21,7 @@ verifiability. This repository holds **code, execution logs and SHA-256 manifest
 |---|---|---|
 | `h8_redemption/` | H8 (does the US banking close lock the USDC redemption channel?) | Blind data collection for the pre-registered test T2′ |
 | `binance_2wqvf/` | H5 (cross-exchange price dispersion), Binance case as an imperfect placebo | Rules fixed before opening the blind data (attachment to the dated update of OSF registration `2wqvf`) |
+| `h2_kraken/` | H2 (reserve shock), comparison on a second exchange | Descriptive post hoc plan and code, registered before the download (OSF `fcwn2`) |
 
 ### `binance_2wqvf/`
 
@@ -49,6 +50,19 @@ To check the manifest: `sha256sum MANIFESTO_SHA256_QUARENTENA_RESGATE_20261120_2
 (Linux/macOS) or `Get-FileHash -Algorithm SHA256 <file>` (Windows PowerShell).
 
 The analysis script (108) will be added after the analysis is run, as stated in the registration.
+
+### `h2_kraken/`
+
+- **Registration:** OSF registration `fcwn2` (16 Dec 2026, public). It is a **descriptive, post hoc** plan, not a
+  confirmatory test: the value for the Silicon Valley Bank week on Kraken was already known; the ordinary
+  weeks on Kraken had not been examined.
+- `plan/` (in Portuguese): the full plan and `04_CONGELAMENTO_KRAKEN.json`, with the SHA-256 of the plan and
+  of the six scripts, identical to the files attached to the registration.
+- `scripts/`: 142 (download and safeguards), 143 (analysis and its test on **invented** data), and two scripts
+  they depend on (106 and 76).
+- `logs/`: log of the test on invented data (43 of 43 checks passed).
+- `SHA256SUMS.txt`: SHA-256 of every file in this folder.
+- No prices and no results are here. One check uses licensed VIX data, which is not published.
 
 ## Environment
 

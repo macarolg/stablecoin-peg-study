@@ -1,0 +1,12 @@
+{
+  "congelado_em_utc": "2026-12-17T01:49:40+00:00",
+  "sha256": {
+    "documentos/2026-12-16_PLANO_FINAL_BANCA/02_ESPECIFICACAO_H2_KRAKEN_PLACEBOS_v3_2026-12-16.md": "c394aab7fa3ce1e8816f7b31ab15d0c80a3a5bebf5a2d9d31491cb9f8a0412fe",
+    "scripts/142_FUNCOES_travas_kraken.py": "f92e519f9266b16439be4a9f095187017097f3976d681e03f11321d64755ca1e",
+    "scripts/142_COLETA_kraken_ohlcvt_usdc_usdt.py": "36cc119981db35bdb651980a4c2cd408561244787eeeb5c57fb1cc181aeb33cd",
+    "scripts/143_ANALISE_h2_kraken_semanas_comparacao.py": "d47a7be7b9470cd96909fdfed3bebc8b875fcba0f3e4ef7ed01d40f9a9226bbb",
+    "scripts/143_TESTE_dados_inventados_kraken.py": "7b8ab1de8a10465b77411467b87166207c2ae0e6605cc7517f78c27f64fa1198",
+    "scripts/106_ANALISE_h2_diferenca_usdc_usdt_blocos.py": "75675940a17113ed7d6b40f4687d97b7eb4c70570422b901652a4ce221d476ab",
+    "scripts/76_FUNCOES_log_auditoria.py": "996a5ef86316d0ad386a6d3071d563caf067cf4f23a01dda021ecf761bc62bb8"
+  }
+}

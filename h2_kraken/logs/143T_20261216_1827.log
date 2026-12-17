@@ -1,0 +1,84 @@
+LOG DE EXECUCAO - scripts/143_TESTE_dados_inventados_kraken.py  (DADOS INVENTADOS)
+inicio_utc: 2026-12-16 21:27:01 UTC   fim_utc: 2026-12-16 21:59:24 UTC   (hora local do inicio: 2026-12-16 18:27:01)
+duracao_segundos: 1943
+python: 3.13.13 (Windows-11-10.0.26300-SP0)
+bibliotecas: pandas 3.0.3 · numpy 2.4.6
+script_sha256: 7b8ab1de8a10465b77411467b87166207c2ae0e6605cc7517f78c27f64fa1198
+
+PARAMETROS:
+  (nenhum)
+
+ENTRADAS (0 arquivos; caminho | bytes | sha256):
+  (nenhuma)
+
+CORPO (N por especificacao, contagens e resultados resumidos):
+  === 1. A conta ===
+  [OK   ] 25 semanas e o SVB iguais à conta independente — maior diferença 0.0e+00
+  [OK   ] nenhuma semana comum encosta nos episódios
+  [OK   ] semanas sem sobreposição
+  
+=== 2. A frase muda quando o resultado muda ===
+  [OK   ] SVB muito negativo -> frase 1 — Na Kraken, nenhuma das 215 semanas comuns teve diferença tão negativa.
+  [OK   ] 3 semanas inventadas piores que o SVB -> frase 2 — k=3, posição=0.019
+  [OK   ] 25 semanas inventadas piores que o SVB -> frase 3 — k=25, posição=0.120
+  [OK   ] 80 semanas inventadas piores que o SVB -> frase 4 — k=80, posição=0.375
+  [OK   ] USDC muito ralo -> não avaliável — A comparação na Kraken não pôde ser avaliada (semana do SVB sem cobertura).
+  [OK   ] fronteiras de 5% e 20%
+  
+=== 3. A bateria ===
+  [OK   ] todas as letras de a até j aparecem — 20 linhas
+  [OK   ] grade: oito linhas
+  [OK   ] queda só no USDC: USDC extremo, USDT não
+  [OK   ] correlação de série quase igual é alta
+  [OK   ] sem efeito, a bateria acusa enfraquecimento — 18 linhas
+  
+=== 4. As travas ===
+  [OK   ] carimbo no início do minuto
+  [OK   ] carimbo no fim do minuto é corrigido
+  [OK   ] para com três minutos de atraso — TRAVA DO CARIMBO: 0 convenções passaram (esperado: 1). Detalhe: [{'deslocamento_min': 0, '
+  [OK   ] para com 1% dos preços diferentes — TRAVA DO CARIMBO: 0 convenções passaram (esperado: 1). Detalhe: [{'deslocamento_min': 0, '
+  [OK   ] para com 5% dos minutos faltando — TRAVA DO CARIMBO: 0 convenções passaram (esperado: 1). Detalhe: [{'deslocamento_min': 0, '
+  [OK   ] bases sobrepostas e pontas no meio do dia
+  [OK   ] preço parado e minuto a minuto: não escolhe no escuro, para — TRAVA DO CARIMBO: 2 convenções passaram (esperado: 1). Detalhe: [{'deslocamento_min': 0, '
+  [OK   ] degrau de preço por ano — {2021: 1.0, 2024: 0.1}
+  [OK   ] a contagem de semanas não depende do preço — ({2021: 42, 2022: 37, 2023: 37, 2024: 45, 2025: 36, 2026: 18}, 215)
+  [OK   ] a contagem bate com as semanas válidas
+  [OK   ] sem autorização não roda — PLANO AINDA NÃO CONGELADO: falta a aprovação final da autora.
+  [OK   ] congelamento: nada mudou
+  [OK   ] congelamento: acusa o arquivo mudado
+  
+=== 5. A coleta, com um arquivo ZIP inventado e cortado em cinco ===
+  [OK   ] índice: nomes e tamanhos
+  [OK   ] arquivo volta idêntico
+  [OK   ] um byte trocado é recusado
+  [OK   ] corte do período
+  [OK   ] trecho que atravessa duas partes
+  
+=== 6. O programa inteiro, do começo ao fim, numa pasta temporária ===
+  [OK   ] minuto para hora: vale o último negócio da hora
+  [OK   ] travas passam e não mostram semanas comuns
+  [OK   ] T do SVB não reproduzido: para e grava a frase «não pôde ser avaliada»
+  [OK   ] erro no meio: refazer sem motivo é recusado
+  [OK   ] refazer com motivo funciona e o nome avisa que o código mudou
+  [OK   ] resultado do programa inteiro é o esperado — N=215, 20 linhas na bateria
+  [OK   ] cruzamento com as datas reais da Bitfinex — 214 semanas em comum
+  [OK   ] segunda execução é recusada
+  [OK   ] correção com motivo sai como POSTERIOR
+  
+=== 7. Simulação: 300 histórias inventadas por cenário ===
+  {'cenario': 'sem efeito', 'frase_1_%': 0.7, 'frase_2_%': 5.0, 'frase_3_%': 15.0, 'frase_4_%': 79.3, 'frase_5_%': 0.0, 'posicao_mediana': 0.484}
+  {'cenario': 'efeito de −5 bps', 'frase_1_%': 24.0, 'frase_2_%': 34.0, 'frase_3_%': 25.0, 'frase_4_%': 17.0, 'frase_5_%': 0.0, 'posicao_mediana': 0.032}
+  {'cenario': 'efeito de −20 bps', 'frase_1_%': 100.0, 'frase_2_%': 0.0, 'frase_3_%': 0.0, 'frase_4_%': 0.0, 'frase_5_%': 0.0, 'posicao_mediana': 0.005}
+  {'cenario': 'efeito de −160 bps', 'frase_1_%': 100.0, 'frase_2_%': 0.0, 'frase_3_%': 0.0, 'frase_4_%': 0.0, 'frase_5_%': 0.0, 'posicao_mediana': 0.005}
+  {'cenario': 'sem efeito, USDC em 60% das horas', 'frase_1_%': 1.0, 'frase_2_%': 4.7, 'frase_3_%': 15.3, 'frase_4_%': 79.0, 'frase_5_%': 0.0, 'posicao_mediana': 0.479}
+  {'cenario': 'sem efeito, USDC parado (degrau de 1 bps, oscila 0,3)', 'frase_1_%': 1.7, 'frase_2_%': 4.7, 'frase_3_%': 16.3, 'frase_4_%': 77.3, 'frase_5_%': 0.0, 'posicao_mediana': 0.507}
+  [OK   ] sem efeito, a semana sai «rara» em cerca de 5% das vezes — 5.7%
+  [OK   ] efeito de −160 bps é sempre visto
+  
+TOTAL: 43 de 43 conferências passaram. DADOS INVENTADOS: nada aqui é resultado.
+
+SAIDAS (1 arquivos; caminho | bytes | sha256):
+  outputs/tabelas/H2_KRAKEN_SEMANAS_2026-12/143T_simulacao_20261216_185924.csv | 414 | 1076a46975f3377877352669b1e9b7a2a49e8b081c5c04c12ae682454d3cbab2
+
+AVISOS:
+  nenhum
