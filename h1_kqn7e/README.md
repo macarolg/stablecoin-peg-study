@@ -27,6 +27,8 @@ deviation had already been examined in other specifications (Table 4.3 of the th
 - `logs/`: runs on invented data only (`--simular`, `--regra`, `--ensaio`). No run on real data yet.
 - `SHA256SUMS.txt`: SHA-256 of every file in this folder.
 
-**Not here yet:** script 69 (the regression of Table 4.3, read by scripts 140 and 141) and the freeze
-file `05_CONGELAMENTO_H1.json`; both will be added before the single run. The analysis uses licensed
+- `scripts/69_ANALISE_lote1_h1_D67_D72.py`: the regression of Table 4.3 (1 Nov 2026), read by scripts
+  140 and 141. Added on 18 Dec 2026 with explanatory comments only; the program tree is unchanged.
+
+**Not here yet:** the freeze file `05_CONGELAMENTO_H1.json`; it will be added before the single run. The analysis uses licensed
 daily data (Bloomberg composite); no data and no results are here.
