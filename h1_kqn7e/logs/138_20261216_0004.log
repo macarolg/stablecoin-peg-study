@@ -1,0 +1,79 @@
+SCRIPT 138 | inicio 2026-12-16T00:04:59 | Python 3.13.13 | numpy 2.4.6
+SHA-256 138_TESTE_alternativas_erro_padrao_h1_dados_inventados.py: cec61b7ad6f80c57dc529112a1cb47e6bb797832036cfff0588012f5ce08957c
+SHA-256 119_FUNCOES_sensibilidade_hac.py: d61f81b3407cfeabc43b5090ff2d54775b10aef249d8f784946d07345c36b143
+DADOS: só inventados. T = 1423, repetições = 2000, cossenos do EWC = 50, valor crítico t = 2.009
+
+pronto: cauda normal, erro maior nos dias marcados False, rho 0
+pronto: cauda normal, erro maior nos dias marcados False, rho 0.3
+pronto: cauda normal, erro maior nos dias marcados False, rho 0.6
+pronto: cauda normal, erro maior nos dias marcados False, rho 0.9
+pronto: cauda normal, erro maior nos dias marcados True, rho 0
+pronto: cauda normal, erro maior nos dias marcados True, rho 0.3
+pronto: cauda normal, erro maior nos dias marcados True, rho 0.6
+pronto: cauda normal, erro maior nos dias marcados True, rho 0.9
+pronto: cauda pesada, erro maior nos dias marcados False, rho 0
+pronto: cauda pesada, erro maior nos dias marcados False, rho 0.3
+pronto: cauda pesada, erro maior nos dias marcados False, rho 0.6
+pronto: cauda pesada, erro maior nos dias marcados False, rho 0.9
+pronto: cauda pesada, erro maior nos dias marcados True, rho 0
+pronto: cauda pesada, erro maior nos dias marcados True, rho 0.3
+pronto: cauda pesada, erro maior nos dias marcados True, rho 0.6
+pronto: cauda pesada, erro maior nos dias marcados True, rho 0.9
+
+=== ALARME FALSO, em % (o certo é 5); média dos 4 cenários de cauda e de erro ===
+metodo              EWC (2018)  NW automático  NW fixo 14  NW fixo 7  automático pré-branqueado
+termo          rho                                                                             
+VIX            0.0         7.0            6.7         6.6        5.8                        6.6
+               0.3         7.2            7.7         7.4        7.3                        7.0
+               0.6         7.9            8.7         8.5        9.0                        7.3
+               0.9         8.5           10.9        11.9       15.3                        9.3
+bitcoin        0.0         5.4            5.9         5.9        5.8                        5.9
+               0.3         5.7            5.8         5.8        5.6                        5.7
+               0.6         5.6            5.6         5.9        5.6                        5.7
+               0.9         5.5            6.0         6.1        6.1                        5.4
+dia sem pregão 0.0         5.2            5.5         5.5        5.3                        5.3
+               0.3         5.0            5.1         5.2        5.0                        4.6
+               0.6         5.0            4.1         4.6        3.9                        4.5
+               0.9         4.8            2.8         1.8        1.0                        0.0
+
+=== PIOR CASO do alarme falso, em % ===
+metodo          EWC (2018)  NW automático  NW fixo 14  NW fixo 7  automático pré-branqueado
+termo                                                                                      
+VIX                    9.6           11.6        12.6       16.7                        9.9
+bitcoin                6.5            6.8         6.8        7.0                        6.6
+dia sem pregão         5.5            5.8         5.9        5.6                        5.6
+
+=== PODER, em % ===
+metodo              EWC (2018)  NW automático  NW fixo 14  NW fixo 7  automático pré-branqueado
+termo          rho                                                                             
+VIX            0.0        79.0           79.6        79.6       79.4                       79.4
+               0.3        67.1           68.6        68.6       68.6                       67.7
+               0.6        53.4           56.2        56.2       57.7                       53.8
+               0.9        35.7           40.1        42.2       47.0                       38.1
+bitcoin        0.0        66.0           67.4        67.3       67.2                       67.1
+               0.3        65.6           67.2        67.2       67.2                       67.2
+               0.6        65.0           66.2        66.2       66.4                       66.1
+               0.9        63.6           65.6        65.9       66.1                       63.8
+dia sem pregão 0.0        99.9           99.9        99.9       99.9                       99.9
+               0.3        99.9           99.9        99.9       99.9                       99.9
+               0.6       100.0          100.0       100.0      100.0                      100.0
+               0.9       100.0          100.0       100.0      100.0                      100.0
+
+=== LARGURA AUTOMÁTICA mediana ===
+termo   VIX  bitcoin  dia sem pregão
+rho                                 
+0.0    10.5      6.0             8.0
+0.3    10.5      6.0             8.0
+0.6    13.0      6.5            10.0
+0.9    21.0     12.2            26.8
+
+=== % não aplicável (pré-branqueado) ===
+termo  VIX  bitcoin  dia sem pregão
+rho                                
+0.0    0.0      0.0             0.0
+0.3    0.0      0.0             0.0
+0.6    0.0      0.0             0.0
+0.9    0.0      0.0            99.8
+
+GERADO: outputs\tabelas\SENSIBILIDADE_HAC_H1_2026-11\138_comparacao_metodos_20261216_000459.csv SHA-256 55176711d6f4f117bf461dfbc65ba310a3fe09fc1e97f6155b2083913ee5d613
+FIM 2026-12-16T00:09:54

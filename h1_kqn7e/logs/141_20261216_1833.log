@@ -1,0 +1,81 @@
+SCRIPT 141 --ensaio  | inicio 2026-12-16T18:33:30 | Python 3.13.13 | numpy 2.4.6 | pandas 3.0.3 | statsmodels 0.15.0 | git 7d5b3a4c1e9a44cdfdfcc8e11f92898c44f75b37
+SHA-256 scripts/141_ANALISE_h1_estresse_continuo_e_diagnosticos.py: bd747b0bd1e5054137db96c95964cae64faa6b6b1f3c452eb3bdf3caae529051
+SHA-256 documentos/ESPECIFICACAO_H1_v5_2026-12-16.md: a4d06959bd055bc83b4a3729796a985d61f82f36914fe2bfc2b4a6909900dbac
+SHA-256 dados/brutos_bloomberg/base_regressao_completa.parquet: a30be60ac5f1d6a2963b4bfe2d935cd337258a9ecbc5200658209797b50f8892
+SHA-256 dados/brutos_bloomberg/daily_essential/stablecoins_daily.parquet: ce03015c4ff4b09b5da36df54f2c2695a87ee35f1a0ab957162af32a0aa300f0
+SHA-256 scripts/69_ANALISE_lote1_h1_D67_D72.py: f295ac17ce50e93854db43845034e2b2edb202095ae2dec1275029362f29b630
+SHA-256 scripts/119_FUNCOES_sensibilidade_hac.py: d61f81b3407cfeabc43b5090ff2d54775b10aef249d8f784946d07345c36b143
+
+Amostra: 1006 dias de pregão, 2022-08-09 a 2026-07-02; 1 desvio-padrão de ΔVIX = 1.700 pontos; DESVIO INVENTADO
+[AVISO DA BIBLIOTECA] FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] InterpolationWarning: The test statistic is outside of the range of p-values available in the look-up table. The actual p-value is greater than the p-value returned.
+[AVISO DA BIBLIOTECA] FutureWarning: kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+[AVISO DA BIBLIOTECA] InterpolationWarning: The test statistic is outside of the range of p-values available in the look-up table. The actual p-value is greater than the p-value returned.
+[AVISO DA BIBLIOTECA] FutureWarning: kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+Regra de leitura: 14 de 14 casos de resposta conhecida corretos; coeficiente igual ao da biblioteca.
+
+=== COEFICIENTES (bps por desvio-padrão de ΔVIX) ===
+              item     moeda        metodo    T  coeficiente  erro_padrao  valor_p  ic95_inf  ic95_sup  ic90_inf  ic90_sup  largura_nw  memoria
+                P1      USDT           EWC 1006       -0.013        0.059    0.832    -0.132     0.107    -0.112     0.087         1.0      NaN
+                P1      USDT NW automático 1006       -0.013        0.070    0.858    -0.151     0.125    -0.128     0.103         1.0      NaN
+                D5      USDT           EWC  995        0.019        0.095    0.839    -0.173     0.212    -0.141     0.180        10.0      NaN
+                D5      USDT NW automático  995        0.019        0.111    0.861    -0.198     0.237    -0.163     0.202        10.0      NaN
+                E3      USDT           EWC 1006        0.182        0.093    0.056    -0.005     0.369     0.026     0.338         2.0      NaN
+                E3      USDT NW automático 1006        0.182        0.104    0.081    -0.022     0.386     0.011     0.353         2.0      NaN
+         E1 no dia      USDT           EWC 1004       -0.048        0.046    0.306    -0.141     0.046    -0.126     0.030         NaN    0.319
+          E1 total      USDT           EWC 1004       -0.002        0.099    0.981    -0.203     0.198    -0.169     0.165         NaN    0.319
+                E2      USDT        blocos  981        0.122        0.083    0.145    -0.042     0.285    -0.016     0.259         NaN      NaN
+      D4 1a metade      USDT           EWC  503       -0.144        0.309    0.646    -0.780     0.493    -0.672     0.384         3.0      NaN
+      D4 1a metade      USDT NW automático  503       -0.144        0.291    0.621    -0.714     0.426    -0.622     0.335         3.0      NaN
+      D4 2a metade      USDT           EWC  503        0.012        0.054    0.834    -0.100     0.123    -0.081     0.104         3.0      NaN
+      D4 2a metade      USDT NW automático  503        0.012        0.063    0.854    -0.111     0.134    -0.092     0.115         3.0      NaN
+                P1      USDC           EWC 1006        0.060        0.053    0.268    -0.048     0.167    -0.030     0.149         5.0      NaN
+                P1      USDC NW automático 1006        0.060        0.053    0.264    -0.045     0.164    -0.028     0.148         5.0      NaN
+                D5      USDC           EWC  995        0.062        0.090    0.494    -0.120     0.244    -0.089     0.213        12.0      NaN
+                D5      USDC NW automático  995        0.062        0.087    0.477    -0.109     0.233    -0.081     0.205        12.0      NaN
+                E3      USDC           EWC 1006        0.081        0.071    0.257    -0.062     0.225    -0.038     0.201         9.0      NaN
+                E3      USDC NW automático 1006        0.081        0.073    0.263    -0.061     0.224    -0.038     0.201         9.0      NaN
+         E1 no dia      USDC           EWC 1004        0.083        0.054    0.130    -0.026     0.192    -0.007     0.174         NaN    0.385
+          E1 total      USDC           EWC 1004        0.198        0.143    0.174    -0.091     0.488    -0.043     0.440         NaN    0.385
+                E2      USDC        blocos  981        0.129        0.113    0.253    -0.092     0.349    -0.057     0.314         NaN      NaN
+      D4 1a metade      USDC           EWC  503        0.221        0.140    0.127    -0.067     0.509    -0.018     0.460         7.0      NaN
+      D4 1a metade      USDC NW automático  503        0.221        0.156    0.157    -0.085     0.527    -0.036     0.478         7.0      NaN
+      D4 2a metade      USDC           EWC  503        0.028        0.057    0.627    -0.089     0.145    -0.069     0.125        11.0      NaN
+      D4 2a metade      USDC NW automático  503        0.028        0.056    0.616    -0.081     0.137    -0.064     0.119        11.0      NaN
+E4 USDC menos USDT diferença           EWC 1006       -0.100        0.131    0.447    -0.365     0.164    -0.320     0.120         9.0      NaN
+E4 USDC menos USDT diferença NW automático 1006       -0.100        0.133    0.449    -0.360     0.159    -0.318     0.118         9.0      NaN
+
+=== DIAGNÓSTICOS ===
+diag moeda                                                     medida  valor
+  D2  USDT                       autocorrelação de ordem 1 do resíduo 0.3167
+  D2  USDT                                Breusch-Godfrey(5), valor-p 0.0000
+  D3  USDT                     ADF, valor-p (hipótese: anda sem rumo) 0.0000
+  D3  USDT KPSS, valor-p entre 0,01 e 0,10 (hipótese: volta ao nível) 0.0551
+  E1  USDT                                memória com 1 defasagem(ns) 0.3193
+  E1  USDT                                Breusch-Godfrey(5), valor-p 0.4588
+  P1  USDT                               média de |d| na amostra, bps 2.9878
+  P1  USDT                       desvio-padrão de |d| na amostra, bps 2.7057
+  D2  USDC                       autocorrelação de ordem 1 do resíduo 0.3829
+  D2  USDC                                Breusch-Godfrey(5), valor-p 0.0000
+  D3  USDC                     ADF, valor-p (hipótese: anda sem rumo) 0.0000
+  D3  USDC KPSS, valor-p entre 0,01 e 0,10 (hipótese: volta ao nível) 0.1000
+  E1  USDC                                memória com 1 defasagem(ns) 0.3853
+  E1  USDC                                Breusch-Godfrey(5), valor-p 0.8219
+  P1  USDC                               média de |d| na amostra, bps 3.0032
+  P1  USDC                       desvio-padrão de |d| na amostra, bps 2.4283
+  D3  ΔVIX                                               ADF, valor-p 0.0000
+  D3  ΔVIX                                              KPSS, valor-p 0.1000
+
+=== LEITURA (regra escrita antes) ===
+H1 com estresse contínuo: NÃO DETECTADO
+positivo no item principal: nenhum
+negativo no item principal: nenhum
+desfavoráveis nos itens extras: nenhum
+FIM 2026-12-16T18:33:45

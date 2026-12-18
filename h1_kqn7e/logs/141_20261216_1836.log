@@ -1,0 +1,22 @@
+SCRIPT 141 --regra  | inicio 2026-12-16T18:36:14 | Python 3.13.13 | numpy 2.4.6 | pandas 3.0.3 | statsmodels 0.15.0 | git 7d5b3a4c1e9a44cdfdfcc8e11f92898c44f75b37
+SHA-256 scripts/141_ANALISE_h1_estresse_continuo_e_diagnosticos.py: bd747b0bd1e5054137db96c95964cae64faa6b6b1f3c452eb3bdf3caae529051
+SHA-256 documentos/ESPECIFICACAO_H1_v5_2026-12-16.md: a4d06959bd055bc83b4a3729796a985d61f82f36914fe2bfc2b4a6909900dbac
+SHA-256 dados/brutos_bloomberg/base_regressao_completa.parquet: a30be60ac5f1d6a2963b4bfe2d935cd337258a9ecbc5200658209797b50f8892
+SHA-256 dados/brutos_bloomberg/daily_essential/stablecoins_daily.parquet: ce03015c4ff4b09b5da36df54f2c2695a87ee35f1a0ab957162af32a0aa300f0
+SHA-256 scripts/69_ANALISE_lote1_h1_D67_D72.py: f295ac17ce50e93854db43845034e2b2edb202095ae2dec1275029362f29b630
+SHA-256 scripts/119_FUNCOES_sensibilidade_hac.py: d61f81b3407cfeabc43b5090ff2d54775b10aef249d8f784946d07345c36b143
+
+Amostra: 1006 dias de pregão, 2022-08-09 a 2026-07-02; 1 desvio-padrão de ΔVIX = 1.700 pontos; DESVIO INVENTADO
+
+=== CHANCE DE CADA LEITURA, % (300 repetições; desvio inventado; efeito em desvios-padrão de |d| por desvio-padrão de ΔVIX) ===
+ memoria  efeito  ASSOCIAÇÃO NEGATIVA  CONTRARIADA  INCONCLUSIVA  NÃO DETECTADO
+     0.3    -0.2                100.0          0.0           0.0            0.0
+     0.3     0.0                  5.7          5.3           4.3           84.7
+     0.3     0.1                  0.0         99.0           0.7            0.3
+     0.3     0.2                  0.0        100.0           0.0            0.0
+     0.9    -0.2                100.0          0.0           0.0            0.0
+     0.9     0.0                  3.7          5.7           4.7           86.0
+     0.9     0.1                  0.0        100.0           0.0            0.0
+     0.9     0.2                  0.0        100.0           0.0            0.0
+GERADO: outputs/tabelas/H1_V5_2026-12/141_regra_20261216_183614.csv SHA-256 eda60bb194c6e124947dc1db4ac290c067723048aa85b0059b4336ad3448bea0
+FIM

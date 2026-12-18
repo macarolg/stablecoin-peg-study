@@ -1,0 +1,26 @@
+SCRIPT 141 --simular  | inicio 2026-12-16T01:00:42 | Python 3.13.13 | numpy 2.4.6 | pandas 3.0.3 | statsmodels 0.15.0 | git 7d5b3a4c1e9a44cdfdfcc8e11f92898c44f75b37
+SHA-256 scripts/141_ANALISE_h1_estresse_continuo_e_diagnosticos.py: beae7340a6aca9e7bfa7920ae882563fd19377fa52c965d31568eac78b23a937
+SHA-256 documentos/ESPECIFICACAO_H1_v5_2026-12-16.md: ainda não existe
+SHA-256 dados/brutos_bloomberg/base_regressao_completa.parquet: a30be60ac5f1d6a2963b4bfe2d935cd337258a9ecbc5200658209797b50f8892
+SHA-256 dados/brutos_bloomberg/daily_essential/stablecoins_daily.parquet: ce03015c4ff4b09b5da36df54f2c2695a87ee35f1a0ab957162af32a0aa300f0
+SHA-256 scripts/69_ANALISE_lote1_h1_D67_D72.py: f295ac17ce50e93854db43845034e2b2edb202095ae2dec1275029362f29b630
+SHA-256 scripts/119_FUNCOES_sensibilidade_hac.py: d61f81b3407cfeabc43b5090ff2d54775b10aef249d8f784946d07345c36b143
+
+Amostra: 1006 dias de pregão, 2022-08-09 a 2026-07-02; 1 desvio-padrão de ΔVIX = 1.700 pontos; DESVIO INVENTADO
+
+=== ALARME FALSO do ΔVIX contínuo, % (certo = 5; 2.000 repetições) ===
+                        forma  rho  EWC  NW7  NWauto
+                       normal  0.0  7.8  7.5     7.9
+                       normal  0.3  8.8  8.3     9.0
+                       normal  0.6  8.6  7.6     8.6
+                       normal  0.9  6.6  3.8     5.9
+                       normal  1.0  6.2  3.6     5.6
+                       normal  1.0  4.0  1.6     3.8
+pesada e maior em dia agitado  0.0 11.7 10.6    11.8
+pesada e maior em dia agitado  0.3 11.9 10.4    12.0
+pesada e maior em dia agitado  0.6 12.6 10.8    12.4
+pesada e maior em dia agitado  0.9 11.8  7.8    12.0
+pesada e maior em dia agitado  1.0 10.2  5.6     9.8
+pesada e maior em dia agitado  1.0  8.2  3.0     8.8
+GERADO: outputs/tabelas/H1_V5_2026-12/141_simulacao_20261216_010042.csv SHA-256 6e10388beea90647a5bd1ce35558bcbf9941a7d8bed34808a0644d69b8fce612
+FIM

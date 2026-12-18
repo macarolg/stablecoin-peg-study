@@ -1,0 +1,156 @@
+SCRIPT 139 | inicio 2026-12-16T00:23:16 | Python 3.13.13 | numpy 2.4.6
+SHA-256 139_TESTE_erro_padrao_h1_calendario_real_desvio_inventado.py: bba03a3daf9d2888d204f263c8c93841141bcb8898fc35b99738d145f0fe2fdd
+SHA-256 119_FUNCOES_sensibilidade_hac.py: d61f81b3407cfeabc43b5090ff2d54775b10aef249d8f784946d07345c36b143
+SHA-256 69_ANALISE_lote1_h1_D67_D72.py: f295ac17ce50e93854db43845034e2b2edb202095ae2dec1275029362f29b630
+SHA-256 base_regressao_completa.parquet: a30be60ac5f1d6a2963b4bfe2d935cd337258a9ecbc5200658209797b50f8892
+T = 1423; repetições = 2000. O desvio das stablecoins NÃO foi usado.
+
+=== CALENDÁRIO ===
+         termo  dias  dias_marcados  sequencias
+           VIX  1423            109          44
+       bitcoin  1423             72          66
+dia sem pregão  1423            418         207
+
+EWC: 50 cossenos, crítico 2.009; NW 48 defasagens, crítico b fixo 2.034; n inicial 7
+
+pronto: erro normal, rho 0
+pronto: erro normal, rho 0.3
+pronto: erro normal, rho 0.6
+pronto: erro normal, rho 0.9
+pronto: erro normal, rho 0.95
+pronto: erro normal, rho 0.98
+pronto: erro pesada, rho 0
+pronto: erro pesada, rho 0.3
+pronto: erro pesada, rho 0.6
+pronto: erro pesada, rho 0.9
+pronto: erro pesada, rho 0.95
+pronto: erro pesada, rho 0.98
+pronto: erro aglomerada, rho 0
+pronto: erro aglomerada, rho 0.3
+pronto: erro aglomerada, rho 0.6
+pronto: erro aglomerada, rho 0.9
+pronto: erro aglomerada, rho 0.95
+pronto: erro aglomerada, rho 0.98
+
+=== ALARME FALSO, % (certo = 5); média dos 3 formatos de erro ===
+metodo                EWC  NW 48, b fixo  NW automático  NW automático, n dobrado  NW fixo 7  automático pré-branqueado
+termo          rho                                                                                                     
+VIX            0.00   7.4            7.8            7.1                       8.3        6.0                        6.6
+               0.30   8.2            8.8            8.0                       9.2        6.7                        7.0
+               0.60   9.7           10.3            9.8                      11.3        9.8                        8.9
+               0.90  13.8           15.1           16.5                      16.3       23.0                       16.5
+               0.95  16.7           17.0           20.9                      19.5       32.0                       21.3
+               0.98  21.2           20.0           25.7                      23.1       40.8                       37.7
+bitcoin        0.00   5.3            5.3            5.7                       5.7        5.5                        5.8
+               0.30   5.3            5.6            5.9                       6.0        5.8                        6.0
+               0.60   5.0            5.3            5.4                       5.7        5.3                        5.5
+               0.90   4.9            5.3            5.9                       5.6        6.1                        5.6
+               0.95   7.4            7.4            9.1                       8.4       10.0                        8.1
+               0.98   7.6            8.0           10.6                       9.4       11.8                       11.2
+dia sem pregão 0.00   4.6            4.6            5.0                       5.1        4.9                        4.8
+               0.30   4.7            5.0            4.9                       5.0        4.8                        4.3
+               0.60   5.2            4.9            4.2                       4.6        4.2                        4.6
+               0.90   5.4            4.3            3.5                       4.4        1.6                        0.0
+               0.95   6.1            4.2            3.6                       4.8        2.1                        NaN
+               0.98   7.2            5.0            3.3                       5.5        2.1                        NaN
+
+=== ALARME FALSO DO VIX, %, por formato ===
+metodo            EWC  NW 48, b fixo  NW automático  NW automático, n dobrado  NW fixo 7  automático pré-branqueado
+forma      rho                                                                                                     
+aglomerada 0.00   7.6            8.2            7.4                       8.7        6.2                        6.8
+           0.30   7.2            7.7            7.3                       8.0        6.2                        6.4
+           0.60   9.0            9.3            9.2                      10.5        9.3                        8.5
+           0.90  11.8           13.3           14.6                      14.8       20.3                       14.2
+           0.95  15.7           15.9           19.9                      18.4       30.4                       19.0
+           0.98  20.0           18.7           23.9                      21.5       40.8                       36.2
+normal     0.00   6.5            7.0            6.2                       7.3        5.4                        6.0
+           0.30   8.3            8.6            8.0                       9.5        7.1                        7.0
+           0.60  10.3           11.0           10.4                      11.6       10.4                        9.2
+           0.90  14.0           15.4           16.6                      16.1       23.4                       16.9
+           0.95  16.2           16.6           20.3                      19.1       33.0                       20.9
+           0.98  20.5           19.1           25.6                      22.6       41.4                       41.9
+pesada     0.00   7.9            8.2            7.8                       9.0        6.5                        7.0
+           0.30   9.0            9.9            8.6                      10.2        6.7                        7.6
+           0.60   9.8           10.6           10.0                      11.8        9.6                        9.0
+           0.90  15.4           16.6           18.3                      18.0       25.4                       18.4
+           0.95  18.3           18.5           22.4                      21.0       32.5                       23.8
+           0.98  23.0           22.1           27.4                      25.2       40.2                       35.0
+
+=== PODER AJUSTADO, % ===
+metodo                EWC  NW 48, b fixo  NW automático  NW automático, n dobrado  NW fixo 7  automático pré-branqueado
+termo          rho                                                                                                     
+VIX            0.00  78.9           78.7           80.3                      79.4       82.0                       81.4
+               0.30  78.0           78.0           79.1                      77.5       81.0                       80.1
+               0.60  78.5           77.8           79.8                      78.5       80.4                       78.6
+               0.90  79.5           79.2           79.7                      79.1       80.8                       79.8
+               0.95  78.6           78.8           78.7                      78.8       79.7                       78.5
+               0.98  79.1           78.8           78.9                      78.8       81.0                       72.9
+bitcoin        0.00  80.3           81.2           81.7                      82.0       81.9                       81.8
+               0.30  79.9           80.0           80.5                      80.0       80.6                       80.3
+               0.60  78.7           78.4           79.4                      79.0       79.7                       79.3
+               0.90  81.0           80.7           81.4                      81.6       81.8                       80.9
+               0.95  79.3           78.3           79.8                      79.6       80.4                       79.5
+               0.98  77.7           76.2           78.4                      77.2       79.3                       78.9
+dia sem pregão 0.00  79.2           78.9           80.4                      79.7       80.3                       80.2
+               0.30  79.7           79.3           80.5                      80.7       80.4                       80.7
+               0.60  79.9           80.0           80.8                      80.6       80.7                       80.7
+               0.90  79.3           79.7           79.9                      79.5       80.6                       83.3
+               0.95  79.7           80.5           80.5                      80.5       81.0                        NaN
+               0.98  79.4           79.6           80.7                      80.0       81.1                        NaN
+
+=== ERRO-PADRÃO MÉDIO ÷ VERDADEIRO (certo = 1) ===
+metodo                EWC  NW 48, b fixo  NW automático  NW automático, n dobrado  NW fixo 7  automático pré-branqueado
+termo          rho                                                                                                     
+VIX            0.00  0.90           0.88           0.92                      0.90       0.94                       0.93
+               0.30  0.88           0.86           0.91                      0.88       0.93                       0.93
+               0.60  0.83           0.81           0.85                      0.82       0.84                       0.88
+               0.90  0.73           0.70           0.70                      0.70       0.60                       0.70
+               0.95  0.68           0.67           0.64                      0.66       0.51                       0.63
+               0.98  0.62           0.63           0.58                      0.61       0.44                       0.57
+bitcoin        0.00  0.96           0.94           0.95                      0.95       0.96                       0.95
+               0.30  0.97           0.95           0.96                      0.95       0.97                       0.96
+               0.60  0.99           0.97           0.99                      0.98       0.99                       0.99
+               0.90  0.97           0.94           0.95                      0.95       0.93                       0.96
+               0.95  0.91           0.89           0.87                      0.89       0.84                       0.89
+               0.98  0.91           0.91           0.85                      0.89       0.82                       0.82
+dia sem pregão 0.00  0.98           0.97           0.98                      0.98       0.99                       0.99
+               0.30  0.99           0.97           0.99                      0.98       0.99                       1.01
+               0.60  0.97           0.96           1.03                      1.01       1.03                       1.01
+               0.90  0.97           1.01           1.05                      1.03       1.18                       0.87
+               0.95  0.94           1.00           1.06                      1.01       1.18                        NaN
+               0.98  0.91           0.97           1.09                      0.99       1.18                        NaN
+
+=== % NÃO APLICÁVEL ===
+metodo               EWC  NW 48, b fixo  NW automático  NW automático, n dobrado  NW fixo 7  automático pré-branqueado
+termo          rho                                                                                                    
+VIX            0.00  0.0            0.0            0.2                       0.3        0.0                        9.4
+               0.30  0.0            0.0            0.1                       0.7        0.0                        8.0
+               0.60  0.0            0.0            0.0                       0.6        0.0                        7.2
+               0.90  0.0            0.0            0.0                       0.0        0.0                        6.3
+               0.95  0.0            0.0            0.0                       0.0        0.0                        7.2
+               0.98  0.0            0.0            0.0                       0.0        0.0                       49.4
+bitcoin        0.00  0.0            0.0            0.0                       0.0        0.0                        9.3
+               0.30  0.0            0.0            0.0                       0.0        0.0                        7.9
+               0.60  0.0            0.0            0.0                       0.0        0.0                        7.2
+               0.90  0.0            0.0            0.0                       0.0        0.0                        6.3
+               0.95  0.0            0.0            0.0                       0.0        0.0                        7.2
+               0.98  0.0            0.0            0.0                       0.0        0.0                       49.4
+dia sem pregão 0.00  0.0            0.0            0.0                       0.0        0.0                        9.3
+               0.30  0.0            0.0            0.0                       0.0        0.0                        7.9
+               0.60  0.0            0.0            0.0                       0.0        0.0                        7.2
+               0.90  0.0            0.0            0.0                       0.0        0.0                       99.8
+               0.95  0.0            0.0            0.0                       0.0        0.0                      100.0
+               0.98  0.0            0.0            0.0                       0.0        0.0                      100.0
+
+=== LARGURA AUTOMÁTICA mediana ===
+termo   VIX  bitcoin  dia sem pregão
+rho                                 
+0.00   13.0      6.7             8.3
+0.30   12.7      6.7             8.5
+0.60   14.0      7.0            10.3
+0.90   22.0     11.7            26.7
+0.95   24.0     14.0            29.7
+0.98   25.0     15.7            31.0
+GERADO: outputs\tabelas\SENSIBILIDADE_HAC_H1_2026-11\139_comparacao_metodos_20261216_002316.csv SHA-256 3c8ec88a0c3e33701e61df9ee9fedd851c4fc5ad94b94d39e370a268eb63628b
+GERADO: outputs\tabelas\SENSIBILIDADE_HAC_H1_2026-11\139_calendario_20261216_002316.csv SHA-256 f5a811820dae85a7c51b2da30bbbb295dcdfb0a3a3ed2bebecee5f05e050950d
+FIM 2026-12-16T00:26:16
